@@ -82,6 +82,5 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/bruno-rafael-martins-5499a88b/">LinkedIn</a> ·
-  <a href="mailto:seuemail@exemplo.com">e-mail</a>
+  <a href="https://www.linkedin.com/in/brunorafaelmartins/">LinkedIn</a>
 </p>
