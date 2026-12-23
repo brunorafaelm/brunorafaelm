@@ -10,7 +10,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/-Joinville%2C%20SC%20🇧🇷-000000?style=for-the-badge" />
   <img src="https://img.shields.io/badge/-PJ%20%2F%20Freelance-000000?style=for-the-badge" />
-  <a href="https://www.linkedin.com/in/bruno-rafael-martins-5499a88b/">
+  <a href="https://www.linkedin.com/in/brunorafaelmartins/">
     <img src="https://img.shields.io/badge/-LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=00FF9C" />
   </a>
 </p>
@@ -38,6 +38,7 @@
 
 - 🏋 **coaching de fitness com IA** — geração inteligente de treinos, acompanhamento de evolução corporal. `React Native · Node · PostgreSQL`
 - 🧬 **plataforma de avaliação ergonômica** — laudos técnicos gerados automaticamente a partir de metodologia científica (OCRA). `.NET · Blazor`
+- ✈ **monitor de passagens aéreas** — acompanha preços com teto por viagem e alerta por e-mail e WhatsApp. `TypeScript · Node · Docker`
 
 <br/>
 
@@ -69,12 +70,7 @@
 <br/>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=brunorafaelm&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0d0d0d&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=brunorafaelm&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0d0d0d" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=brunorafaelm&theme=dark&hide_border=true&background=0d0d0d&ring=00FF9C&fire=00FF9C" />
+  <img src="https://streak-stats.demolab.com/?user=brunorafaelm&theme=dark&hide_border=true&background=0d0d0d&ring=00FF9C&fire=00FF9C&exclude_days=Fri%2CSat%2CSun" />
 </p>
 
 <p align="center">
